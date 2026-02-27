@@ -1,0 +1,6 @@
+@RDYAssesment_HostAddress = http://localhost:5145
+
+GET {{RDYAssesment_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
